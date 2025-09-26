@@ -1,0 +1,30 @@
+[
+  {
+    "name": "John Doe",
+    "age": 30,
+    "city": "New York",
+    "email": "john.doe@email.com",
+    "department": "Engineering"
+  },
+  {
+    "name": "Jane Smith",
+    "age": 25,
+    "city": "Los Angeles",
+    "email": "jane.smith@email.com",
+    "department": "Marketing"
+  },
+  {
+    "name": "Bob Johnson",
+    "age": 35,
+    "city": "Chicago",
+    "email": "bob.johnson@email.com",
+    "department": "Sales",
+    "country": "USA"
+  },
+  {
+    "name": "Alice Brown",
+    "age": 28,
+    "city": "Seattle",
+    "email": "alice.brown@email.com"
+  }
+]
